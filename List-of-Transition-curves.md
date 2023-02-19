@@ -1,0 +1,1 @@
+While these variations on the basic curves are used in specific situations, the clothoid, cubic parabola, lemniscate, and spiral are still the main types of transition curves used in railway engineering.
