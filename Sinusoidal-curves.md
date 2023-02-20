@@ -1,39 +1,26 @@
-Sinusoidal curves, also known as "sine curves" or "wavy curves," are a type of geometric curve used in roadway or railway engineering to provide a smooth transition between two straight sections of road or rail with different radii of curvature. They are named for their resemblance to the shape of a sine wave.
+Sinusoidal transition curves are a type of curve used in roadway or railway engineering to provide a smooth transition between a straight section and a curved section of roadway or track. They consist of a curve that follows a sinusoidal path, with the radius of curvature changing gradually along its length.
 
-The equation for a sinusoidal curve can be expressed as:
+To calculate the coordinates, radius, and tangential direction at a given distance from the start along a sinusoidal transition curve, we can use the following formulas:
 
-y = A * sin(Bx)
+Calculation of the sinusoidal transition curve radius:
+R = L / (2 * pi * n)
 
-where y is the vertical coordinate of a point on the curve, x is the horizontal coordinate, A is the amplitude of the curve (half the distance between the peak and valley), and B is the wave number (the number of waves per unit distance). By varying the values of A and B, we can create different shapes and sizes of sinusoidal curves.
+where R is the radius of the sinusoidal transition curve, L is the length of the curve, and n is the number of full sinusoidal cycles in the curve.
 
-To calculate the coordinates, radius, and tangential direction at a given distance from the start along the curve, we need to first find the equation of the curve in terms of x and y, and then differentiate it to obtain the slope (tangential direction) at any point along the curve.
+Calculation of the sinusoidal transition curve length:
+L = R * 2 * pi * n
 
-The formula for the radius of curvature of a curve expressed in terms of y is:
+where L is the length of the curve, R is the radius of the sinusoidal transition curve, and n is the number of full sinusoidal cycles in the curve.
 
-R = ((1 + y'^2)^(3/2)) / |y'|
+Calculation of the coordinates and tangential direction at a given distance s along the curve:
+x = x0 + (s - s0) * cos(theta0) + (R / k) * sin(k * (s - s0) + phi) * sin(theta0 + (k * (s - s0) + phi) / 2)
+y = y0 + (s - s0) * sin(theta0) - (R / k) * sin(k * (s - s0) + phi) * cos(theta0 + (k * (s - s0) + phi) / 2)
+theta = theta0 + atan((k * (s - s0) + phi) / cos(theta0 + (k * (s - s0) + phi) / 2))
 
-where y' is the derivative of y with respect to x. To calculate the radius of curvature at a point on a sinusoidal curve, we first need to find the derivative of y with respect to x:
+where x0 and y0 are the coordinates of the starting point of the curve, theta0 is the tangential direction at the starting point, R is the radius of the sinusoidal transition curve, k is a constant that determines the shape of the curve (usually between 1.2 and 2.0), phi is a phase shift angle (usually between 30 and 45 degrees), s0 is the starting distance along the curve (usually zero), and s is the distance along the curve at which we want to calculate the coordinates and tangential direction.
 
-y' = AB * cos(Bx)
+Note that the values of k and phi can be adjusted to meet specific design requirements for the curve, such as maximum allowable superelevation or maximum allowable lateral acceleration.
 
-Using this value of y', we can then calculate the radius of curvature at any point on the curve using the above formula.
-
-To calculate the coordinates at a given distance s along the curve, we can use the following formulae:
-
-x = x0 + s - ((2A/B) * cos(Bx0))
-y = y0 + (A * sin(Bx0)) + ((A/B) * (1 - cos(Bs)))
-
-where (x0, y0) is the starting point on the curve, B is the wave number, and x0 and s are the x-coordinates of the starting point and the point at distance s, respectively.
-
-To calculate the tangential direction (slope) at a point on the curve, we can differentiate the equation for y with respect to x:
-
-y' = AB * cos(Bx)
-
-This gives us the slope of the curve at any point along the curve. Alternatively, we can calculate the slope using the formula:
-
-tan(theta) = dy/dx
-
-where theta is the angle between the curve and the x-axis, and dy/dx is the derivative of y with respect to x. We can use the above formula to calculate the slope at any point on the curve.
 
 
 
