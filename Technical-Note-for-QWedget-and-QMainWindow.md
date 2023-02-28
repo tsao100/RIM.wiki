@@ -1,3 +1,5 @@
+```
+
 RIM::RIM(QWidget *parent)
     : QMainWindow(parent)
 {
@@ -20,5 +22,8 @@ RIM::RIM(QWidget *parent)
 
 }
 
+```
+```
 Parent window of QFileDialog is RIM(Derive from QMainWindow), therefore getOpenFileName(this,...), getOpenFileName(nullptr,...)  are correct. 
 (QWidget *parent) is parent of QMainWindow, if use getOpenFileName(parent,...), the RIM app will crash in release build.
+```
