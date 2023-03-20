@@ -7,7 +7,8 @@ RIM::RIM(QWidget *parent)
 
 
     QObject::connect(ui.openAction, &QAction::triggered, [&]() {
-        QString fileName = QFileDialog::getOpenFileName(this, QObject::tr("Open File"), "D:\\AlignmentTools\\ini", QObject::tr("All Files (*.prj)"));
+        QString fileName = QFileDialog::getOpenFileName(this, QObject::tr("Open File"), "D:\\AlignmentTools\\ini",
+                 QObject::tr("All Files (*.prj)"));
         if (!fileName.isEmpty()) {
             // Do something with the selected file here
             qDebug() << "Selected file:" << fileName;
