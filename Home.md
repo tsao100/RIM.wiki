@@ -7,6 +7,6 @@ ToDO:
 * Implement TrackCenterline::Findpw, OK.
 * Implement TrackCenterline::Finda, OK.
 * Implement TrackCenterline::Findr, OK.
-* Implement TrackCenterline::FindCant, 
+* Implement TrackCenterline::FindCant, //needs to add member variable enum Curve type or ptID: TT, TS, SC...
 * Implement TrackCenterline::FindLocalChainage(ContinuousChainage), 
 * Implement TrackCenterline::FindContinuousChainage(LocalChainage), 
